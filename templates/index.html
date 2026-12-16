@@ -1,48 +1,30 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>agilit</title>
-    <link rel="stylesheet" href="..//index.css">
+<meta charset="UTF-8">
+<title>Início - Agilit</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-<header>
-<nav>
-<h1>TechSistemas</h1>
+<h1>Agilit</h1>
 <ul>
 <li><a href="{{ url_for('index') }}">Início</a></li>
-<li><a href="{{ url_for('sobre') }}">Sobre Nós</a></li>
+<li><a href="{{ url_for('sobre') }}">Sobre</a></li>
 <li><a href="{{ url_for('servicos') }}">Serviços</a></li>
+<li><a href="{{ url_for('parceiros') }}">Parceiros</a></li>
 </ul>
-</nav>
-</header>
-<main>
-<section class="hero">
-<h2>Transformando ideias em soluções digitais inteligentes</h2>
-<p>Somos uma empresa especializada no desenvolvimento de sistemas sob medida para impulsionar a eficiência e o crescimento do seu negócio.</p>
-<a href="{{ url_for('servicos') }}" class="btn">Conheça nossos sistemas</a>
-</section>
-<section class="destaques">
-<h3>Por que escolher a TechSistemas?</h3>
-<div class="cards">
-<div class="card">
-<h4>Tecnologia Moderna</h4>
-<p>Utilizamos as melhores ferramentas e arquiteturas do mercado para garantir segurança e escalabilidade.</p>
-</div>
-<div class="card">
-<h4>Foco no Cliente</h4>
-<p>Cada sistema é planejado de acordo com as necessidades reais da sua operação.</p>
-</div>
-<div class="card">
-<h4>Suporte Contínuo</h4>
-<p>Acompanhamos todas as etapas do projeto, desde o planejamento até a manutenção pós-entrega.</p>
-</div>
-</div>
-</section>
-</main>
-<footer>
-<p>&copy; 2026 Desenvolvimento de Sistemas. </p>
-</footer>
+<hr>
+<h2>Bem-vindo à Agilit!</h2>
+<p>A Agilit é uma empresa que cria sistemas e sites rápidos para ajudar outras empresas no dia a dia.</p>
+<p>Trabalhamos com tecnologia simples, ágil e segura.</p>
+<br>
+<h3>O que fazemos:</h3>
+<ul>
+<li>Sistemas para computadores e celulares</li>
+<li>Sites para empresas</li>
+<li>Suporte técnico para clientes</li>
+</ul>
+<hr>
+<p>Agilit - Desenvolvimento de Sistemas - 2026</p>
 </body>
 </html>
