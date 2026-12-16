@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>agilit</title>
+    <link rel="stylesheet" href="..//index.css">
+</head>
+<body>
+<header>
+<nav>
+<h1>TechSistemas</h1>
+<ul>
+<li><a href="{{ url_for('index') }}">Início</a></li>
+<li><a href="{{ url_for('sobre') }}">Sobre Nós</a></li>
+<li><a href="{{ url_for('servicos') }}">Serviços</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section class="hero">
+<h2>Transformando ideias em soluções digitais inteligentes</h2>
+<p>Somos uma empresa especializada no desenvolvimento de sistemas sob medida para impulsionar a eficiência e o crescimento do seu negócio.</p>
+<a href="{{ url_for('servicos') }}" class="btn">Conheça nossos sistemas</a>
+</section>
+<section class="destaques">
+<h3>Por que escolher a TechSistemas?</h3>
+<div class="cards">
+<div class="card">
+<h4>Tecnologia Moderna</h4>
+<p>Utilizamos as melhores ferramentas e arquiteturas do mercado para garantir segurança e escalabilidade.</p>
+</div>
+<div class="card">
+<h4>Foco no Cliente</h4>
+<p>Cada sistema é planejado de acordo com as necessidades reais da sua operação.</p>
+</div>
+<div class="card">
+<h4>Suporte Contínuo</h4>
+<p>Acompanhamos todas as etapas do projeto, desde o planejamento até a manutenção pós-entrega.</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Desenvolvimento de Sistemas. </p>
+</footer>
+</body>
+</html>
